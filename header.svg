@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" width="800" height="180" shape-rendering="crispEdges">
+  <defs>
+    <style>
+      .star-a { animation: twinkle 3.2s ease-in-out infinite; }
+      .star-b { animation: twinkle 4.1s ease-in-out 0.9s infinite; }
+      .star-c { animation: twinkle 2.7s ease-in-out 1.7s infinite; }
+      .star-d { animation: twinkle 5.0s ease-in-out 0.4s infinite; }
+      .cursor  { animation: blink 1.1s steps(1, end) infinite; }
+
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.95; }
+        50%      { opacity: 0.25; }
+      }
+      @keyframes blink {
+        0%, 49%  { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Night sky background -->
+  <rect width="800" height="180" rx="6" fill="#0d1117"/>
+  <rect x="0" y="130" width="800" height="50" fill="#10151e"/>
+  <rect x="0" y="156" width="800" height="24" fill="#131924"/>
+
+  <!-- Quiet pixel horizon silhouettes -->
+  <rect x="0" y="152" width="140" height="4" fill="#131924"/>
+  <rect x="190" y="152" width="90" height="4" fill="#131924"/>
+  <rect x="520" y="152" width="160" height="4" fill="#131924"/>
+  <rect x="550" y="148" width="80" height="4" fill="#131924"/>
+  <rect x="710" y="152" width="90" height="4" fill="#131924"/>
+
+  <!-- Twinkling pixel stars -->
+  <!-- 4-point cross star 1 -->
+  <g class="star-a" fill="#c9d1d9">
+    <rect x="116" y="32" width="4" height="4"/>
+    <rect x="112" y="36" width="12" height="4"/>
+    <rect x="116" y="40" width="4" height="4"/>
+  </g>
+  <!-- 4-point cross star 2 -->
+  <g class="star-b" fill="#a5d6ff">
+    <rect x="444" y="44" width="4" height="4"/>
+    <rect x="440" y="48" width="12" height="4"/>
+    <rect x="444" y="52" width="4" height="4"/>
+  </g>
+  <!-- 4-point cross star 3 -->
+  <g class="star-c" fill="#f6e8b1">
+    <rect x="560" y="28" width="4" height="4"/>
+    <rect x="556" y="32" width="12" height="4"/>
+    <rect x="560" y="36" width="4" height="4"/>
+  </g>
+
+  <!-- Single-pixel stars -->
+  <rect class="star-d" x="48"  y="28" width="4" height="4" fill="#8b949e"/>
+  <rect class="star-b" x="80"  y="56" width="4" height="4" fill="#6e7681"/>
+  <rect class="star-c" x="184" y="24" width="4" height="4" fill="#c9d1d9"/>
+  <rect class="star-a" x="236" y="48" width="4" height="4" fill="#8b949e"/>
+  <rect class="star-d" x="296" y="20" width="4" height="4" fill="#a5d6ff"/>
+  <rect class="star-b" x="352" y="36" width="4" height="4" fill="#8b949e"/>
+  <rect class="star-a" x="392" y="64" width="4" height="4" fill="#6e7681"/>
+  <rect class="star-c" x="504" y="24" width="4" height="4" fill="#c9d1d9"/>
+  <rect class="star-d" x="528" y="68" width="4" height="4" fill="#8b949e"/>
+  <rect class="star-a" x="612" y="56" width="4" height="4" fill="#6e7681"/>
+  <rect class="star-b" x="748" y="40" width="4" height="4" fill="#c9d1d9"/>
+  <rect class="star-c" x="724" y="92" width="4" height="4" fill="#8b949e"/>
+  <rect class="star-d" x="416" y="116" width="4" height="4" fill="#6e7681"/>
+  <rect class="star-a" x="596" y="108" width="4" height="4" fill="#8b949e"/>
+
+  <!-- Pixel crescent moon (upper right, 4px grid) -->
+  <g transform="translate(656, 28)" fill="#f6e8b1">
+    <rect x="16" y="0"  width="16" height="4"/>
+    <rect x="8"  y="4"  width="24" height="4"/>
+    <rect x="4"  y="8"  width="20" height="4"/>
+    <rect x="0"  y="12" width="20" height="4"/>
+    <rect x="0"  y="16" width="16" height="4"/>
+    <rect x="0"  y="20" width="16" height="4"/>
+    <rect x="0"  y="24" width="16" height="4"/>
+    <rect x="0"  y="28" width="16" height="4"/>
+    <rect x="0"  y="32" width="20" height="4"/>
+    <rect x="4"  y="36" width="20" height="4"/>
+    <rect x="8"  y="40" width="24" height="4"/>
+    <rect x="16" y="44" width="16" height="4"/>
+    <!-- Subtle inner highlight -->
+    <rect x="4"  y="16" width="4" height="16" fill="#fff7d6"/>
+  </g>
+
+  <!-- Pixel-art "shabnam" (6px pixel grid, x=72, y=72) -->
+  <g transform="translate(72, 72)" fill="#e6edf3">
+    <!-- s -->
+    <rect x="6"  y="12" width="24" height="6"/>
+    <rect x="0"  y="18" width="6"  height="6"/>
+    <rect x="6"  y="24" width="18" height="6"/>
+    <rect x="24" y="30" width="6"  height="6"/>
+    <rect x="0"  y="36" width="24" height="6"/>
+
+    <!-- h (offset x=36) -->
+    <rect x="36" y="0"  width="6"  height="42"/>
+    <rect x="48" y="12" width="12" height="6"/>
+    <rect x="42" y="18" width="6"  height="6"/>
+    <rect x="60" y="18" width="6"  height="24"/>
+
+    <!-- a (offset x=72) -->
+    <rect x="78" y="12" width="18" height="6"/>
+    <rect x="96" y="18" width="6"  height="24"/>
+    <rect x="78" y="24" width="18" height="6"/>
+    <rect x="72" y="30" width="6"  height="6"/>
+    <rect x="78" y="36" width="18" height="6"/>
+
+    <!-- b (offset x=108) -->
+    <rect x="108" y="0"  width="6"  height="42"/>
+    <rect x="120" y="12" width="12" height="6"/>
+    <rect x="114" y="18" width="6"  height="6"/>
+    <rect x="132" y="18" width="6"  height="18"/>
+    <rect x="114" y="36" width="18" height="6"/>
+
+    <!-- n (offset x=144) -->
+    <rect x="144" y="12" width="6"  height="30"/>
+    <rect x="156" y="12" width="12" height="6"/>
+    <rect x="150" y="18" width="6"  height="6"/>
+    <rect x="168" y="18" width="6"  height="24"/>
+
+    <!-- a (offset x=180) -->
+    <rect x="186" y="12" width="18" height="6"/>
+    <rect x="204" y="18" width="6"  height="24"/>
+    <rect x="186" y="24" width="18" height="6"/>
+    <rect x="180" y="30" width="6"  height="6"/>
+    <rect x="186" y="36" width="18" height="6"/>
+
+    <!-- m (offset x=216) -->
+    <rect x="216" y="12" width="12" height="6"/>
+    <rect x="234" y="12" width="6"  height="6"/>
+    <rect x="216" y="18" width="6"  height="24"/>
+    <rect x="228" y="18" width="6"  height="18"/>
+    <rect x="240" y="18" width="6"  height="24"/>
+
+    <!-- Blinking pixel cursor (offset x=258) -->
+    <rect class="cursor" x="258" y="12" width="12" height="30" fill="#a5d6ff"/>
+  </g>
+</svg>
